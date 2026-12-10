@@ -785,6 +785,8 @@ void function KillPlayersOnDropship( entity dropship )
 
 			vector randomAngles = Vector( 0, RandomFloatRange( 0, 360 ), 0 )
 
+			DisableDemigod( player )
+
 			player.ClearInvulnerable() // Because we set invulnerable when the players get on
 			player.SetRagdollImpactFX( HUMAN_RAGDOLL_IMPACT_TABLE_IDX )
 			player.BecomeRagdoll( ( randomAngles.AnglesToForward() + Vector( 0, 0, 1.25 ) ) * 70000, false )
