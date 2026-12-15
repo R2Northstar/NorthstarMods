@@ -196,9 +196,6 @@ void function SpawnFrontlineSquad( int team, int numFreeSlots )
 	{
 		npc.Minimap_AlwaysShow( TEAM_MILITIA, null )
 		npc.Minimap_AlwaysShow( TEAM_IMC, null )
-
-		if ( SPECTRE_LEECHED_TYPE == 2 && IsSpectre( npc ) )
-			thread MoveAISlotOnLeeched( npc )
 	}
 
 	// make the squad assault the correct frontline
@@ -572,8 +569,11 @@ void function FreeAISlotOnDeathThread( entity soldier )
 		}
 	)
 
-	if ( SPECTRE_LEECHED_TYPE == 1 || SPECTRE_LEECHED_TYPE == 2 )
+	if ( ( SPECTRE_LEECHED_TYPE == 1 || SPECTRE_LEECHED_TYPE == 2 ) && IsSpectre( soldier ) )
 	{
+		if ( SPECTRE_LEECHED_TYPE == 2 )
+			thread MoveAISlotOnLeeched( soldier )
+
 		WaitSignal( soldier, "OnDeath", "OnLeeched" )
 		WaitEndFrame()
 	}

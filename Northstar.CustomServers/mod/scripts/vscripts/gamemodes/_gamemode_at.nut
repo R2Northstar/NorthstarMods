@@ -1423,7 +1423,7 @@ void function AT_SpawnDroppodSquad( AT_WaveOrigin campData, int spawnId, string 
 		spawnpoint = campData.ent
 
 	// add variation to spawns
-	wait RandomFloat( 1.0 )
+	wait 1.0
 
 	thread AT_HandleSquadSpawn(
 		Spawn_TrackedDropPodSquad( aiType, AT_AI_TEAM, SQUAD_SIZE, spawnpoint, "", eDropPodFlag.DISSOLVE_AFTER_DISEMBARKS ),
@@ -1526,7 +1526,7 @@ void function AT_SpawnReaper( AT_WaveOrigin campData, int spawnId, int scriptMan
 		spawnpoint = campData.ent
 
 	// add variation to spawns
-	wait RandomFloat( 1.0 )
+	wait 1.0
 
 	thread AT_HandleReaperSpawn( Spawn_TrackedWarpfallReaper( AT_AI_TEAM, 1, spawnpoint ), campData, spawnId, scriptManagerId )
 }
@@ -1588,7 +1588,7 @@ void function AT_SpawnBountyTitan( AT_WaveOrigin campData, int spawnId, int scri
 		spawnpoint = campData.ent
 
 	// add variation to spawns
-	wait RandomFloat( 1.0 )
+	wait 1.0
 
 	// look up titan to use
 	array<string> bountyAiSettings = []
