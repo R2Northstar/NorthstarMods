@@ -392,5 +392,8 @@ Drücke Ja, um zuzustimmen. Du kannst diese Entscheidung jederzeit im Modmenü �
 		"TEAMSWITCH_GAMEMODE"             "Spielmodus erlaubt keine Teamänderungen"
 		"TEAMSWITCH_GAMEPLAY"             "Teamänderungen sind nicht außerhalb der Spielphase erlaubt"
 		"TEAMSWITCH_DISABLED"             "Aktiver Spielmodus erlaubt keine Team Änderungen"
+		"BLEEDOUT_CALL_HELP"             "Du verblutest!"
+		"HAS_NON_VANILLA_MODS"             "Du hast derzeit Mods aktiviert (mit \"!\" markiert), die nicht mit Vanilla kompatibel sind. Du kannst sie im Modmenü deaktivieren."
+		"PROGRESSION_TOGGLE_VANILLA"             "Fortschritt kann auf Vanilla-Servern nicht deaktiviert werden."
 	}
 }
